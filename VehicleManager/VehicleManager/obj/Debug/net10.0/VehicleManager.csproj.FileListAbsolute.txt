@@ -1,0 +1,14 @@
+C:\Users\guile\Desktop\VehicleManager\VehicleManager\bin\Debug\net10.0\VehicleManager.exe
+C:\Users\guile\Desktop\VehicleManager\VehicleManager\bin\Debug\net10.0\VehicleManager.deps.json
+C:\Users\guile\Desktop\VehicleManager\VehicleManager\bin\Debug\net10.0\VehicleManager.runtimeconfig.json
+C:\Users\guile\Desktop\VehicleManager\VehicleManager\bin\Debug\net10.0\VehicleManager.dll
+C:\Users\guile\Desktop\VehicleManager\VehicleManager\bin\Debug\net10.0\VehicleManager.pdb
+C:\Users\guile\Desktop\VehicleManager\VehicleManager\obj\Debug\net10.0\VehicleManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\guile\Desktop\VehicleManager\VehicleManager\obj\Debug\net10.0\VehicleManager.AssemblyInfoInputs.cache
+C:\Users\guile\Desktop\VehicleManager\VehicleManager\obj\Debug\net10.0\VehicleManager.AssemblyInfo.cs
+C:\Users\guile\Desktop\VehicleManager\VehicleManager\obj\Debug\net10.0\VehicleManager.csproj.CoreCompileInputs.cache
+C:\Users\guile\Desktop\VehicleManager\VehicleManager\obj\Debug\net10.0\VehicleManager.dll
+C:\Users\guile\Desktop\VehicleManager\VehicleManager\obj\Debug\net10.0\refint\VehicleManager.dll
+C:\Users\guile\Desktop\VehicleManager\VehicleManager\obj\Debug\net10.0\VehicleManager.pdb
+C:\Users\guile\Desktop\VehicleManager\VehicleManager\obj\Debug\net10.0\VehicleManager.genruntimeconfig.cache
+C:\Users\guile\Desktop\VehicleManager\VehicleManager\obj\Debug\net10.0\ref\VehicleManager.dll
