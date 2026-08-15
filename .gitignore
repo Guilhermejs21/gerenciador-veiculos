@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+# Local configuration and secrets
+.env
+.env.*
+appsettings.Local.json
+secrets.json
+
+# Logs and temporary files
+*.log
+*.tmp
